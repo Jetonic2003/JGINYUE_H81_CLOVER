@@ -1,4 +1,4 @@
-My Configuration:
+## My Configuration:
 
 CPU: Intel Core i3-4130
 
